@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>PowerLogos Saúde · Copy do João x Copy alternativa</title>
+<style>
+:root{--navy:#112B43;--pet:#007C83;--ice:#F5F7FA;--gold:#C5A16B;--ink:#1d2733;--mute:#5d6b7a;--line:#dde3ea}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,"Segoe UI",Aptos,system-ui,sans-serif;color:var(--ink);background:var(--ice);line-height:1.55;font-size:15px}
+header.top{background:var(--navy);color:#fff;padding:28px 24px 22px}
+.wrap{max-width:1240px;margin:0 auto}
+header.top h1{margin:0 0 6px;font-size:24px;font-weight:650;letter-spacing:-.01em}
+header.top p{margin:0;color:#c8d3de;max-width:820px}
+.bar{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 24px}
+.bar button{font:inherit;font-size:13px;border:1px solid var(--line);background:#fff;color:var(--navy);padding:7px 12px;border-radius:999px;cursor:pointer}
+.bar button[aria-pressed="true"]{background:var(--pet);border-color:var(--pet);color:#fff}
+.bar .sp{flex:1}
+.bar a{font-size:13px;color:var(--pet);text-decoration:none;margin-left:6px}
+.legend{font-size:12px;color:var(--mute)}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;vertical-align:-1px;margin:0 4px 0 10px}
+main{padding:24px}
+.diffs{background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:10px;padding:18px 22px;margin-bottom:28px}
+.diffs h2{margin:0 0 8px;font-size:17px;color:var(--navy)}
+.diffs ol{margin:0;padding-left:20px}
+.diffs li{margin:5px 0}
+section.sec{background:#fff;border:1px solid var(--line);border-radius:10px;margin-bottom:22px;overflow:hidden}
+.sec>h2{margin:0;padding:14px 20px;background:var(--navy);color:#fff;font-size:16px;font-weight:600}
+.sec>h2 span{color:var(--gold);margin-right:8px;font-variant-numeric:tabular-nums}
+.head,.r{display:grid;grid-template-columns:150px 1fr 1fr}
+.head{background:#eef2f6;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);font-weight:600}
+.head>div,.r>div{padding:10px 14px}
+.r{border-top:1px solid var(--line)}
+.r .k{font-size:12px;color:var(--mute);font-weight:600}
+.r .b{background:#f2fbfb;border-left:3px solid var(--pet)}
+.r.same .b{background:#fafbfc;border-left-color:var(--line);color:var(--mute)}
+.r.same .b::before{content:"igual";display:inline-block;font-size:10px;text-transform:uppercase;letter-spacing:.08em;background:#e8edf2;color:var(--mute);padding:1px 6px;border-radius:4px;margin-right:6px;vertical-align:1px}
+.r.new .b::before{content:"nova";display:inline-block;font-size:10px;text-transform:uppercase;letter-spacing:.08em;background:var(--gold);color:#fff;padding:1px 6px;border-radius:4px;margin-right:6px;vertical-align:1px}
+.r.h .a,.r.h .b{font-weight:650;color:var(--navy);font-size:16px}
+.r.same.h .b{color:var(--mute)}
+mark.tbc{background:#fff3d6;color:#7a5200;padding:0 4px;border-radius:3px;font-size:.9em;font-weight:500}
+.why{margin:0;padding:12px 20px;border-top:1px solid var(--line);background:#fffaf0;font-size:14px}
+.why b{color:var(--navy)}
+body.only-b .a,body.only-b .head .ca{display:none}
+body.only-a .b,body.only-a .head .cb,body.only-a .why{display:none}
+body.only-b .head,body.only-b .r,body.only-a .head,body.only-a .r{grid-template-columns:150px 1fr}
+body.only-changed .r.same{display:none}
+@media (max-width:820px){
+  .head{display:none}
+  .r{grid-template-columns:1fr}
+  .r .a::before{content:"João";display:block;font-size:10px;text-transform:uppercase;letter-spacing:.08em;color:var(--mute);margin-bottom:2px}
+  body.only-b .r,body.only-a .r{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <h1>PowerLogos Saúde · copy do João x copy alternativa</h1>
+    <p>LP "Marketing para a Saúde" (PT-PT). Mesmas 11 secções e blocos da LP montada. Texto em destaque = muda; "igual" = mantém o texto do João. Amarelo = a confirmar com o cliente antes de publicar.</p>
+  </div>
+</header>
+
+<div class="bar">
+  <div class="wrap">
+    <button type="button" data-mode="" aria-pressed="true">Lado a lado</button>
+    <button type="button" data-mode="only-b" aria-pressed="false">Só alternativa</button>
+    <button type="button" data-mode="only-a" aria-pressed="false">Só João</button>
+    <button type="button" id="tg-changed" aria-pressed="false">Esconder o que fica igual</button>
+    <span class="sp"></span>
+    <span class="legend"><i style="background:var(--pet)"></i>muda<i style="background:var(--line)"></i>igual<i style="background:#ffe3a3"></i>a confirmar</span>
+    <a href="https://contatoeltonmiranda-code.github.io/powerlogos-saude-preview/" target="_blank" rel="noopener">LP atual</a>
+  </div>
+</div>
+
+<main class="wrap">
+
+<div class="diffs">
+  <h2>As 5 maiores diferenças</h2>
+  <ol>
+    <li><b>Dor concreta no lugar de desafios gerais.</b> Secção 03 com cenas do dia do médico: horários livres, relatório com gostos e sem marcações, Instagram parado, falta de tempo entre consultas.</li>
+    <li><b>As 4 objeções do briefing respondidas no texto.</b> "Já fiz anúncios" (dor 2, nova FAQ 4, secção 06); "não tenho tempo" (pilar 02, passo 3); "nada agressivo" (hero, 02, 09); "percebem o setor?" (testemunho).</li>
+    <li><b>Medição até à marcação como diferença.</b> H1 ("Marketing médico que se mede em consultas marcadas"), descrição do hero, pilar 01 e o novo título da secção 06: "Contamos contactos e marcações, não gostos".</li>
+    <li><b>Honestidade como argumento de venda.</b> "Preferimos comunicar com rigor a prometer o que não depende de nós", "se não for o momento, dizemos-lho", formulário sem perguntas sobre orçamento.</li>
+    <li><b>Menos clichê, mais [a confirmar].</b> Saem "transformando", "descubra", tríades e o slogan do método. Selos, métricas, morada, prazo, periodicidade e honorários ficam marcados.</li>
+  </ol>
+</div>
+
+<!-- 01 -->
+<section class="sec">
+  <h2><span>01</span>Hero</h2>
+  <div class="head"><div>Bloco</div><div class="ca">João</div><div class="cb">Alternativa</div></div>
+  <div class="r"><div class="k">Eyebrow</div><div class="a">Marketing para médicos e clínicas</div><div class="b">Marketing para médicos, dentistas e clínicas</div></div>
+  <div class="r h"><div class="k">H1</div><div class="a">Mais pacientes. Mais autoridade. Uma marca médica mais forte.</div><div class="b">Marketing médico que se mede em consultas marcadas. <mark class="tbc">a confirmar: H1 aprovado no briefing, trocar só com o OK do João</mark></div></div>
+  <div class="r"><div class="k">Descrição 1</div><div class="a">Marketing estratégico para médicos, clínicas e profissionais de saúde que querem crescer, diferenciar-se e comunicar o seu valor com confiança.</div><div class="b">Ajudamos clínicas e médicos especialistas a serem encontrados por quem já procura os seus tratamentos e a perceber que contactos chegam, de facto, a marcação.</div></div>
+  <div class="r"><div class="k">Descrição 2</div><div class="a">Na PowerLogos, combinamos captação de pacientes, desenvolvimento de marca pessoal médica e assessoria de imprensa para construir estratégias de comunicação e crescimento adaptadas a cada projeto.</div><div class="b">A PowerLogos reúne numa só equipa a captação de pacientes, a marca pessoal médica e a assessoria de imprensa, com uma comunicação sóbria e atenta às regras da publicidade em saúde.</div></div>
+  <div class="r same"><div class="k">CTA</div><div class="a">Pedir Análise Estratégica</div><div class="b">Pedir Análise Estratégica</div></div>
+  <div class="r same"><div class="k">Nota do CTA</div><div class="a">Uma primeira conversa personalizada, sem compromisso.</div><div class="b">Uma primeira conversa personalizada, sem compromisso.</div></div>
+  <div class="r same"><div class="k">Título do form</div><div class="a">Peça a sua Análise Estratégica</div><div class="b">Peça a sua Análise Estratégica</div></div>
+  <p class="why"><b>Por que muda:</b> o H1 do João promete três "mais" que qualquer agência promete; a alternativa diz como o trabalho é avaliado (pela agenda, não pelo alcance), o que responde a quem já pagou por relatórios de gostos e não promete números que a agência não controla. A descrição 1 sustenta o título: ser encontrado por quem procura os tratamentos e saber que contactos chegam a marcação. O CTA fica: aprovado no briefing.</p>
+  <p class="why"><b>Outras opções de promessa:</b> "Seja encontrado por quem já procura os seus tratamentos." (promete visibilidade, mas não a medição até à marcação) · "Saiba quantos pacientes o seu marketing traz à consulta." (põe o relatório à frente do paciente e "traz" soa a resultado prometido)</p>
+</section>
+
+<!-- 02 -->
+<section class="sec">
+  <h2><span>02</span>Confiança</h2>
+  <div class="head"><div>Bloco</div><div class="ca">João / LP atual</div><div class="cb">Alternativa</div></div>
+  <div class="r h"><div class="k">H2</div><div class="a">A confiança começa na experiência</div><div class="b">Na saúde, comunicar exige outro cuidado</div></div>
+  <div class="r same"><div class="k">Selo 1</div><div class="a">8+ anos · de experiência da agência</div><div class="b">8+ anos · de experiência da agência <mark class="tbc">[a confirmar]</mark></div></div>
+  <div class="r same"><div class="k">Selo 2</div><div class="a">+500 · empresas acompanhadas</div><div class="b">+500 · empresas acompanhadas <mark class="tbc">[a confirmar]</mark></div></div>
+  <div class="r same"><div class="k">Selo 3</div><div class="a">Google Partner · Google Ads</div><div class="b">Google Partner · Google Ads <mark class="tbc">[a confirmar: estatuto atual e uso da marca]</mark></div></div>
+  <div class="r same"><div class="k">Selo 4</div><div class="a">Meta Partner · Facebook e Instagram</div><div class="b">Meta Partner · Facebook e Instagram <mark class="tbc">[a confirmar: estatuto atual e uso da marca]</mark></div></div>
+  <div class="r"><div class="k">Parágrafo 1</div><div class="a">Marketing para a saúde exige mais do que boas ideias. Exige estratégia, conhecimento do setor e capacidade de execução.</div><div class="b">Ninguém escolhe um médico como escolhe um restaurante. A comunicação tem de respeitar essa cautela: informação rigorosa e nenhuma promessa que a clínica não possa cumprir.</div></div>
+  <div class="r"><div class="k">Parágrafo 2</div><div class="a">Trabalhamos com projetos de diferentes áreas e colocamos essa experiência ao serviço de médicos e clínicas que procuram uma presença digital consistente e uma abordagem profissional à comunicação. <b>Uma proposta integrada: performance, marca pessoal, produção de conteúdos e relações com os media.</b></div><div class="b">Trazemos a experiência de projetos de vários setores e aplicamo-la com as regras próprias da saúde. <b>Numa só equipa: campanhas, marca pessoal, produção de conteúdos e relações com os media.</b></div></div>
+  <p class="why"><b>Por que muda:</b> em vez de afirmar que é preciso estratégia, mostra que a agência percebe porque é que a saúde é diferente (a cautela do paciente). Os selos não mudam e só aparecem depois de validados.</p>
+</section>
+
+<!-- 03 -->
+<section class="sec">
+  <h2><span>03</span>Problema</h2>
+  <div class="head"><div>Bloco</div><div class="ca">João</div><div class="cb">Alternativa</div></div>
+  <div class="r h"><div class="k">H2 (2 linhas)</div><div class="a">O desafio não é apenas estar presente.<br>É ser a escolha certa.</div><div class="b">A qualidade clínica não aparece sozinha<br>nos resultados do Google.</div></div>
+  <div class="r"><div class="k">Lead</div><div class="a">Tem uma boa equipa, investe na qualidade dos cuidados e sabe que o seu projeto tem potencial. Mas isso não significa que os pacientes certos o encontrem — nem que o mercado reconheça tudo o que diferencia a sua prática.</div><div class="b">A sua equipa é boa e quem já o conhece volta. O problema está antes disso: quem ainda não o conhece pesquisa, compara e marca noutro lado, muitas vezes sem saber o que diferencia a sua prática.</div></div>
+  <div class="r"><div class="k">H3</div><div class="a">Talvez se identifique com alguns destes desafios:</div><div class="b">Algum destes cenários lhe é familiar?</div></div>
+  <div class="r"><div class="k">Dor 1 · agenda</div><div class="a">A clínica não recebe tantos pedidos de marcação como poderia.</div><div class="b">Há horários livres na agenda que podiam estar ocupados.</div></div>
+  <div class="r"><div class="k">Dor 2 · gráfico</div><div class="a">Existe investimento em marketing, mas é difícil perceber o impacto real.</div><div class="b">Paga anúncios ou uma agência, mas o relatório mostra alcance e gostos, não marcações.</div></div>
+  <div class="r"><div class="k">Dor 3 · olho</div><div class="a">O seu conhecimento e percurso profissional ainda não têm a visibilidade que merecem.</div><div class="b">O seu percurso é sólido, mas online parece igual ao de qualquer colega.</div></div>
+  <div class="r"><div class="k">Dor 4 · conversa</div><div class="a">A presença nas redes sociais é irregular ou não acompanha a qualidade do trabalho clínico.</div><div class="b">O Instagram da clínica fica semanas parado ou não mostra o nível do trabalho clínico.</div></div>
+  <div class="r"><div class="k">Dor 5 · relógio</div><div class="a">Falta tempo para planear, produzir e manter uma comunicação consistente.</div><div class="b">Entre consultas, cirurgias e gestão, não sobra tempo para pensar em conteúdos.</div></div>
+  <div class="r"><div class="k">Dor 6 · bússola</div><div class="a">Já trabalhou com fornecedores, mas não sentiu uma verdadeira orientação estratégica.</div><div class="b">Já contratou fornecedores que executavam tarefas, mas ninguém definia a estratégia.</div></div>
+  <div class="r"><div class="k">Fecho</div><div class="a">A solução não está necessariamente em publicar mais. Está em definir a mensagem certa, chegar às pessoas certas e construir confiança ao longo de toda a experiência de contacto.</div><div class="b">Publicar mais raramente resolve. Resolve saber a quem fala e com que mensagem, e medir o que acontece depois do primeiro contacto.</div></div>
+  <div class="r same"><div class="k">CTA</div><div class="a">Quero analisar o meu projeto</div><div class="b">Quero analisar o meu projeto</div></div>
+  <p class="why"><b>Por que muda:</b> cada dor vira uma cena que o médico reconhece no seu dia. A dor 2 responde a "já fiz anúncios e não vi resultados"; a dor 5, a "não tenho tempo".</p>
+</section>
+
+<!-- 04 -->
+<section class="sec">
+  <h2><span>04</span>Três pilares</h2>
+  <div class="head"><div>Bloco</div><div class="ca">João</div><div class="cb">Alternativa</div></div>
+  <div class="r h"><div class="k">H2</div><div class="a">Uma estratégia integrada para médicos e clínicas</div><div class="b">Captação, marca e imprensa no mesmo plano</div></div>
+  <div class="r"><div class="k">Lead</div><div class="a">Não trabalhamos a comunicação como um conjunto de tarefas isoladas. Começamos pelos objetivos do seu projeto e combinamos os serviços que fazem sentido para os alcançar.</div><div class="b">Quando anúncios, redes sociais e imprensa estão com pessoas diferentes, cada uma puxa para o seu lado. Começamos pelos seus objetivos e escolhemos só os serviços que os servem.</div></div>
+  <div class="r same"><div class="k">01 · título</div><div class="a">Captação de pacientes e marketing de performance</div><div class="b">Captação de pacientes e marketing de performance</div></div>
+  <div class="r"><div class="k">01 · texto</div><div class="a">Criamos estratégias de aquisição de procura qualificada através de Google Ads, Meta Ads e páginas de conversão. Da escolha dos canais à análise dos contactos, acompanhamos os indicadores que ajudam a perceber o impacto do investimento.</div><div class="b">Anúncios no Google para quem pesquisa um tratamento na sua zona, campanhas no Meta e páginas feitas para receber pedidos de marcação. Medimos os contactos que chegam e, com a sua equipa de receção, quantos passam a consulta.</div></div>
+  <div class="r same"><div class="k">01 · inclui</div><div class="a">Planeamento de campanhas, anúncios de pesquisa e redes sociais, landing pages, acompanhamento de leads e otimização contínua.</div><div class="b">Planeamento de campanhas, anúncios de pesquisa e redes sociais, landing pages, acompanhamento de leads e otimização contínua.</div></div>
+  <div class="r same"><div class="k">02 · título</div><div class="a">Marca pessoal e autoridade médica</div><div class="b">Marca pessoal e autoridade médica</div></div>
+  <div class="r"><div class="k">02 · texto</div><div class="a">A experiência clínica merece uma comunicação à altura. Desenvolvemos o posicionamento de médicos e especialistas, transformando conhecimento e percurso profissional numa presença pública coerente, diferenciada e credível.</div><div class="b">Os pacientes escolhem pessoas, não só clínicas. Ajudamos o médico a explicar o que faz, para quem e com que formação, em conteúdos que a nossa equipa planeia e produz, sem lhe pedir horas que não tem.</div></div>
+  <div class="r same"><div class="k">02 · inclui</div><div class="a">Estratégia de marca pessoal, conteúdos especializados, fotografia, vídeo e comunicação para Instagram, LinkedIn, Facebook e TikTok.</div><div class="b">Estratégia de marca pessoal, conteúdos especializados, fotografia, vídeo e comunicação para Instagram, LinkedIn, Facebook e TikTok.</div></div>
+  <div class="r same"><div class="k">03 · título</div><div class="a">Assessoria de imprensa e comunicação médica</div><div class="b">Assessoria de imprensa e comunicação médica</div></div>
+  <div class="r"><div class="k">03 · texto</div><div class="a">O conhecimento de um médico pode contribuir para esclarecer temas relevantes para a sociedade. Desenvolvemos estratégias de relações com os media, identificando temas e oportunidades editoriais para televisão, rádio, imprensa escrita e publicações digitais.</div><div class="b">Quando um tema de saúde está na atualidade, os jornalistas procuram especialistas que o expliquem com rigor. Identificamos esses temas, preparamos o médico e apresentamos a proposta aos meios adequados: televisão, rádio, imprensa escrita e digital.</div></div>
+  <div class="r same"><div class="k">03 · inclui</div><div class="a">Planeamento de temas, preparação de porta-vozes, propostas editoriais, acompanhamento de entrevistas e comunicação com jornalistas.</div><div class="b">Planeamento de temas, preparação de porta-vozes, propostas editoriais, acompanhamento de entrevistas e comunicação com jornalistas.</div></div>
+  <div class="r same"><div class="k">03 · aviso</div><div class="a">A decisão de publicar ou entrevistar pertence sempre aos órgãos de comunicação social. Não prometemos cobertura editorial garantida.</div><div class="b">A decisão de publicar ou entrevistar pertence sempre aos órgãos de comunicação social. Não prometemos cobertura editorial garantida.</div></div>
+  <div class="r same"><div class="k">CTA</div><div class="a">Pedir Análise Estratégica</div><div class="b">Pedir Análise Estratégica</div></div>
+  <div class="r"><div class="k">Complementares · H3</div><div class="a">Outras competências que complementam a estratégia</div><div class="b">Também fazemos, quando o plano o pede</div></div>
+  <div class="r same"><div class="k">Complementares · lista</div><div class="a">Produção audiovisual e fotografia profissional · Gestão estratégica de redes sociais · Desenvolvimento de landing pages · Influencer marketing, quando adequado ao projeto · Novos formatos de publicidade digital, sujeitos à avaliação da sua relevância e disponibilidade</div><div class="b">Produção audiovisual e fotografia profissional · Gestão estratégica de redes sociais · Desenvolvimento de landing pages · Influencer marketing, quando adequado ao projeto · Novos formatos de publicidade digital, sujeitos à avaliação da sua relevância e disponibilidade</div></div>
+  <p class="why"><b>Por que muda:</b> os títulos dos pilares ficam (são a navegação da oferta); o texto de cada um diz o que acontece na prática e o que o médico ganha. Saem "transformando" e "coerente, diferenciada e credível".</p>
+</section>
+
+<!-- 05 -->
+<section class="sec">
+  <h2><span>05</span>Testemunho</h2>
+  <div class="head"><div>Bloco</div><div class="ca">João</div><div class="cb">Alternativa</div></div>
+  <div class="r h"><div class="k">H2</div><div class="a">A experiência de quem já trabalha connosco</div><div class="b">Ouça quem já trabalha connosco</div></div>
+  <div class="r"><div class="k">Lead</div><div class="a">A melhor forma de conhecer a nossa abordagem é ouvir quem acompanha o trabalho da PowerLogos de perto.</div><div class="b">Se a dúvida é se percebemos o setor médico, a resposta mais honesta vem de um médico que acompanha o nosso trabalho.</div></div>
+  <div class="r same"><div class="k">H3</div><div class="a">Testemunho do Dr. David Sanz</div><div class="b">Testemunho do Dr. David Sanz</div></div>
+  <div class="r same"><div class="k">Cargo</div><div class="a">Cirurgião maxilofacial e cofundador do Instituto Português da Face.</div><div class="b">Cirurgião maxilofacial e cofundador do Instituto Português da Face. <mark class="tbc">[a confirmar: autorização de nome, imagem e cargo]</mark></div></div>
+  <div class="r"><div class="k">Texto</div><div class="a">Conheça a experiência do Dr. David Sanz com a PowerLogos e a importância de uma comunicação profissional alinhada com a identidade de um projeto médico.</div><div class="b">Neste vídeo, o Dr. David Sanz fala da experiência de trabalhar com a PowerLogos. <mark class="tbc">[a confirmar: ajustar ao tema real do vídeo; sem citações]</mark></div></div>
+  <div class="r same"><div class="k">CTA</div><div class="a">Pedir a minha Análise Estratégica</div><div class="b">Pedir a minha Análise Estratégica</div></div>
+  <p class="why"><b>Por que muda:</b> liga o vídeo à objeção "como sei que compreendem o setor médico?" e deixa de descrever um conteúdo de vídeo que ainda ninguém viu.</p>
+</section>
+
+<!-- 06 -->
+<section class="sec">
+  <h2><span>06</span>Resultados</h2>
+  <div class="head"><div>Bloco</div><div class="ca">João</div><div class="cb">Alternativa</div></div>
+  <div class="r h"><div class="k">H2</div><div class="a">Resultados que merecem ser analisados</div><div class="b">Contamos contactos e marcações, não gostos</div></div>
+  <div class="r"><div class="k">Lead</div><div class="a">Uma estratégia de marketing não deve ser avaliada apenas pelo número de publicações ou visualizações. Importa perceber que oportunidades gerou e como contribuiu para os objetivos do negócio.</div><div class="b">Visualizações e seguidores são fáceis de mostrar num relatório. A uma clínica interessa saber quantos pedidos de contacto chegaram, quantos deram origem a consulta e quanto custou cada um.</div></div>
+  <div class="r same"><div class="k">H3 do caso</div><div class="a">Exemplo de projeto na área da medicina estética</div><div class="b">Exemplo de projeto na área da medicina estética</div></div>
+  <div class="r"><div class="k">Texto do caso</div><div class="a">Trabalhámos a captação de contactos e o acompanhamento de resultados para um projeto da área da estética médica.</div><div class="b">Num projeto de medicina estética, tratámos da captação de contactos e do acompanhamento dos pedidos recebidos.</div></div>
+  <div class="r"><div class="k">Métrica 1</div><div class="a">[INSERIR RESULTADO VALIDADO: número de leads / contactos]</div><div class="b">Pedidos de contacto · <mark class="tbc">[a confirmar]</mark></div></div>
+  <div class="r"><div class="k">Métrica 2</div><div class="a">[INSERIR RESULTADO VALIDADO: marcações efetivas]</div><div class="b">Marcações efetivas · <mark class="tbc">[a confirmar]</mark></div></div>
+  <div class="r"><div class="k">Métrica 3</div><div class="a">[INSERIR RESULTADO VALIDADO: período da campanha e, se aplicável, receita atribuível]</div><div class="b">Período da campanha · <mark class="tbc">[a confirmar]</mark></div></div>
+  <div class="r same"><div class="k">Aviso</div><div class="a">Os resultados variam consoante a especialidade, localização, investimento, capacidade de resposta e contexto de cada clínica. Os exemplos apresentados não representam uma garantia de resultados futuros.</div><div class="b">Os resultados variam consoante a especialidade, localização, investimento, capacidade de resposta e contexto de cada clínica. Os exemplos apresentados não representam uma garantia de resultados futuros.</div></div>
+  <p class="why"><b>Por que muda:</b> o título afirma o critério de medição, resposta direta a quem já pagou por "alcance". Os números do site antigo (126 / 96 / 41 mil € / 60 dias) só entram com fonte e autorização; sem isso, o bloco fica qualitativo ou sai.</p>
+</section>
+
+<!-- 07 -->
+<section class="sec">
+  <h2><span>07</span>Imprensa</h2>
+  <div class="head"><div>Bloco</div><div class="ca">João</div><div class="cb">Alternativa</div></div>
+  <div class="r same"><div class="k">Eyebrow</div><div class="a">Assessoria de imprensa médica</div><div class="b">Assessoria de imprensa médica</div></div>
+  <div class="r h"><div class="k">H2</div><div class="a">O seu conhecimento pode chegar mais longe</div><div class="b">Quando um tema de saúde é notícia, quem o explica?</div></div>
+  <div class="r"><div class="k">Parágrafo</div><div class="a">Ser reconhecido pelo que sabe exige mais do que visibilidade. Exige uma comunicação relevante, rigorosa e preparada para diferentes públicos.</div><div class="b">Normalmente, o especialista que já estava identificado e preparado para falar. É esse trabalho prévio que a assessoria de imprensa faz por si.</div></div>
+  <div class="r"><div class="k">Lateral</div><div class="a">A nossa assessoria de imprensa ajuda médicos e especialistas a identificar temas com interesse público e a apresentá-los aos meios de comunicação social, com enquadramento profissional e respeito pela independência editorial.</div><div class="b">Identificamos temas com interesse público na sua especialidade, preparamos a mensagem e apresentamo-la aos jornalistas com rigor, sem confundir informação com publicidade.</div></div>
+  <div class="r"><div class="k">H3</div><div class="a">Quatro formas de ampliar o alcance do conhecimento</div><div class="b">Onde o seu conhecimento pode aparecer</div></div>
+  <div class="r"><div class="k">Televisão</div><div class="a">Entrevistas e participações em programas com espaço para informação especializada.</div><div class="b">Entrevistas e participações em programas que abordam temas de saúde.</div></div>
+  <div class="r"><div class="k">Rádio</div><div class="a">Conversas e intervenções sobre temas de saúde com relevância pública.</div><div class="b">Conversas e comentários sobre temas de saúde com interesse público.</div></div>
+  <div class="r"><div class="k">Imprensa escrita</div><div class="a">Artigos, entrevistas e contributos para publicações e revistas.</div><div class="b">Artigos de opinião, entrevistas e contributos para jornais e revistas.</div></div>
+  <div class="r"><div class="k">Meios digitais</div><div class="a">Conteúdos editoriais, entrevistas e participações em plataformas de informação online.</div><div class="b">Artigos, entrevistas e participações em sites de informação geral e de saúde.</div></div>
+  <div class="r same"><div class="k">Provas (3 a 6)</div><div class="a">[capturas reais de artigos e entrevistas]</div><div class="b">[capturas reais de artigos e entrevistas] <mark class="tbc">[a confirmar: meio, título, médico, data e link; sem barra de "parceiros"]</mark></div></div>
+  <div class="r same"><div class="k">Nota</div><div class="a">Cada oportunidade depende do enquadramento do tema, do interesse jornalístico e da decisão do respetivo órgão de comunicação social.</div><div class="b">Cada oportunidade depende do enquadramento do tema, do interesse jornalístico e da decisão do respetivo órgão de comunicação social.</div></div>
+  <div class="r"><div class="k">CTA</div><div class="a">Quero reforçar a minha autoridade médica</div><div class="b">Quero falar sobre assessoria de imprensa</div></div>
+  <p class="why"><b>Por que muda:</b> a pergunta do título põe o médico na cena (o tema na notícia e quem é chamado a explicá-lo). O CTA deixa "autoridade médica", que soa a autopromoção, e diz o assunto da conversa.</p>
+</section>
+
+<!-- 08 -->
+<section class="sec">
+  <h2><span>08</span>Método</h2>
+  <div class="head"><div>Bloco</div><div class="ca">João</div><div class="cb">Alternativa</div></div>
+  <div class="r same h"><div class="k">H2</div><div class="a">Não começamos pelas publicações. Começamos pela estratégia.</div><div class="b">Não começamos pelas publicações. Começamos pela estratégia.</div></div>
+  <div class="r"><div class="k">Lead</div><div class="a">Cada especialidade, clínica e profissional tem uma realidade diferente. Por isso, desenvolvemos um plano adaptado às necessidades e à fase de crescimento de cada projeto.</div><div class="b">Uma clínica dentária em Lisboa e um cirurgião com consultório próprio precisam de planos diferentes. Por isso, o plano só é feito depois de conhecermos o seu caso.</div></div>
+  <div class="r"><div class="k">1 · Diagnóstico</div><div class="a">Conhecemos a clínica ou o especialista, os serviços prioritários, o posicionamento atual e os principais desafios de comunicação e captação.</div><div class="b">Olhamos para os tratamentos que quer destacar, de onde vêm hoje os seus pacientes, o que já foi feito em marketing e o que não resultou.</div></div>
+  <div class="r"><div class="k">2 · Posicionamento</div><div class="a">Definimos públicos, mensagens, canais e oportunidades, com atenção à credibilidade profissional e às exigências do setor da saúde.</div><div class="b">Definimos a quem falar, com que mensagem e em que canais, dentro das regras da publicidade em saúde e do que a sua especialidade permite.</div></div>
+  <div class="r"><div class="k">3 · Execução</div><div class="a">Colocamos em prática as ações selecionadas: campanhas, produção de conteúdos, comunicação digital, marca pessoal e/ou assessoria de imprensa.</div><div class="b">A equipa PowerLogos põe o plano em prática. Do seu lado, pedimos sobretudo aprovações e algum tempo para gravações, quando o plano as incluir.</div></div>
+  <div class="r"><div class="k">4 · Acompanhamento</div><div class="a">Monitorizamos os indicadores definidos, analisamos o que está a funcionar e ajustamos o trabalho para melhorar continuamente a estratégia.</div><div class="b">Revemos os indicadores combinados consigo <mark class="tbc">[periodicidade a confirmar]</mark>, dizemos o que está e o que não está a funcionar, e ajustamos.</div></div>
+  <div class="r"><div class="k">Fecho</div><div class="a">Um método claro. Uma equipa próxima. Uma estratégia pensada para o seu projeto.</div><div class="b">Em cada fase, sabe o que está a ser feito e porquê.</div></div>
+  <p class="why"><b>Por que muda:</b> cada passo diz o que acontece e o que se pede ao médico. O passo 3 responde a "não tenho tempo" com honestidade. Sai o slogan em três partes.</p>
+</section>
+
+<!-- 09 -->
+<section class="sec">
+  <h2><span>09</span>Equipa</h2>
+  <div class="head"><div>Bloco</div><div class="ca">João</div><div class="cb">Alternativa</div></div>
+  <div class="r h"><div class="k">H2</div><div class="a">Pessoas reais, estratégia próxima</div><div class="b">Quem vai trabalhar no seu projeto</div></div>
+  <div class="r"><div class="k">Parágrafo 1</div><div class="a">A PowerLogos é uma agência portuguesa de marketing e comunicação com experiência em projetos de diferentes setores. Na área da saúde, reunimos competências de performance, posicionamento, produção audiovisual e assessoria de imprensa.</div><div class="b">A PowerLogos é uma agência portuguesa de marketing e comunicação, sediada no Espaço Amoreiras, em Lisboa <mark class="tbc">[a confirmar]</mark>. Trabalha com vários setores e tem uma área dedicada à saúde.</div></div>
+  <div class="r"><div class="k">Parágrafo 2</div><div class="a">Acompanhamos projetos em Lisboa e em todo o país, com uma abordagem que começa por ouvir, compreender e definir prioridades antes de executar.</div><div class="b">Acompanhamos clínicas e médicos em Lisboa e no resto do país. Antes de propor qualquer serviço, ouvimos, e dizemos com franqueza quando um serviço não faz sentido para o seu caso.</div></div>
+  <div class="r"><div class="k">H3</div><div class="a">Conheça quem está por trás da estratégia</div><div class="b">Quem responde pela estratégia</div></div>
+  <div class="r same"><div class="k">Nome e cargo</div><div class="a">João Duarte Luzia · Fundador e CEO da PowerLogos</div><div class="b">João Duarte Luzia · Fundador e CEO da PowerLogos <mark class="tbc">[a confirmar]</mark></div></div>
+  <div class="r"><div class="k">Parágrafo 3</div><div class="a">Acreditamos que uma boa comunicação de saúde deve ser tão estratégica quanto responsável. O nosso compromisso é ajudar cada cliente a comunicar melhor o valor do seu trabalho, com proximidade e objetivos claros.</div><div class="b">Na saúde, uma promessa exagerada custa mais do que uma campanha fraca: custa a confiança dos pacientes. Por isso, preferimos comunicar com rigor a prometer o que não depende de nós.</div></div>
+  <p class="why"><b>Por que muda:</b> troca "acreditamos que..." por uma posição concreta sobre promessas, que é o que o público exigente quer ouvir. A morada vem do rodapé da LP atual e fica marcada.</p>
+</section>
+
+<!-- 10 -->
+<section class="sec">
+  <h2><span>10</span>Perguntas frequentes</h2>
+  <div class="head"><div>Bloco</div><div class="ca">João</div><div class="cb">Alternativa</div></div>
+  <div class="r same h"><div class="k">1 · P</div><div class="a">Trabalham com clínicas ou também com médicos individualmente?</div><div class="b">Trabalham com clínicas ou também com médicos individualmente?</div></div>
+  <div class="r"><div class="k">1 · R</div><div class="a">Com ambos. Desenvolvemos estratégias para profissionais que querem reforçar a sua marca pessoal e para clínicas que procuram melhorar a comunicação, o posicionamento e a captação de pacientes.</div><div class="b">Com ambos. Com clínicas, o foco costuma ser a captação de pacientes e o posicionamento da marca. Com médicos, a marca pessoal e, quando faz sentido, a presença na imprensa.</div></div>
+  <div class="r same h"><div class="k">2 · P</div><div class="a">Que especialidades podem trabalhar com a PowerLogos?</div><div class="b">Que especialidades podem trabalhar com a PowerLogos?</div></div>
+  <div class="r"><div class="k">2 · R</div><div class="a">Acompanhamos projetos de diferentes áreas da saúde, incluindo clínicas médicas, medicina dentária e medicina estética. A proposta depende dos objetivos, do público e das regras aplicáveis a cada especialidade.</div><div class="b">Acompanhamos clínicas médicas, medicina dentária e medicina estética, entre outras áreas. Cada especialidade tem regras de publicidade próprias, e a proposta tem-nas em conta desde o início.</div></div>
+  <div class="r same h"><div class="k">3 · P</div><div class="a">A PowerLogos faz apenas gestão de redes sociais?</div><div class="b">A PowerLogos faz apenas gestão de redes sociais?</div></div>
+  <div class="r"><div class="k">3 · R</div><div class="a">Não. As redes sociais podem fazer parte da estratégia, mas o nosso trabalho inclui também marketing de performance, desenvolvimento de marca pessoal, conteúdos audiovisuais, landing pages e assessoria de imprensa.</div><div class="b">Não. As redes sociais podem entrar no plano, mas o trabalho principal está nas campanhas de Google Ads e Meta Ads, na marca pessoal, nos conteúdos audiovisuais, nas landing pages e na assessoria de imprensa.</div></div>
+  <div class="r new h"><div class="k">4 · P</div><div class="a">Já tenho alguém a gerir as redes sociais. Posso trabalhar convosco?</div><div class="b">Já fiz anúncios e não vi resultados. O que muda?</div></div>
+  <div class="r new"><div class="k">4 · R</div><div class="a">Sim. Podemos avaliar necessidades complementares — por exemplo, campanhas de Google Ads, posicionamento médico ou assessoria de imprensa — sem pressupor a substituição de todos os parceiros atuais.</div><div class="b">Primeiro, percebemos porquê: público, mensagem, página ou a forma como os contactos eram tratados. Depois medimos pedidos de contacto e marcações, não só cliques, e ajustamos com base nesses números.</div></div>
+  <div class="r h"><div class="k">5 · P</div><div class="a">É possível contratar apenas marca pessoal ou assessoria de imprensa?</div><div class="b">Posso contratar só um serviço ou manter quem já me gere as redes?</div></div>
+  <div class="r"><div class="k">5 · R</div><div class="a">Sim, quando o serviço isolado fizer sentido para os objetivos do projeto. A primeira conversa ajuda-nos a perceber qual o modelo de colaboração mais adequado.</div><div class="b">Sim, às duas. Podemos tratar só das campanhas, só da marca pessoal ou só da assessoria de imprensa, quando isso servir os seus objetivos, sem pressupor a substituição dos parceiros atuais.</div></div>
+  <div class="r same h"><div class="k">6 · P</div><div class="a">Garantem mais pacientes ou presença na televisão?</div><div class="b">Garantem mais pacientes ou presença na televisão?</div></div>
+  <div class="r"><div class="k">6 · R</div><div class="a">Não prometemos resultados garantidos. A captação depende de vários fatores e as publicações ou entrevistas editoriais são sempre decididas pelos órgãos de comunicação social. Trabalhamos com método, acompanhamento e objetivos definidos em conjunto.</div><div class="b">Não. A captação depende da especialidade, da localização, do investimento e da resposta da clínica aos contactos. E a decisão de publicar ou entrevistar é sempre dos órgãos de comunicação social. Comprometemo-nos com método, acompanhamento e objetivos definidos consigo.</div></div>
+  <div class="r same h"><div class="k">7 · P</div><div class="a">Trabalham apenas em Lisboa?</div><div class="b">Trabalham apenas em Lisboa?</div></div>
+  <div class="r"><div class="k">7 · R</div><div class="a">Não. A PowerLogos trabalha com projetos em Lisboa e noutras regiões de Portugal, adaptando a colaboração às necessidades de cada cliente.</div><div class="b">Não. Estamos em Lisboa, mas trabalhamos com clínicas e médicos de outras regiões de Portugal, adaptando a colaboração a cada caso.</div></div>
+  <div class="r same h"><div class="k">8 · P</div><div class="a">Quanto custa trabalhar com a PowerLogos?</div><div class="b">Quanto custa trabalhar com a PowerLogos?</div></div>
+  <div class="r"><div class="k">8 · R</div><div class="a">O investimento depende dos objetivos, dos serviços necessários e da dimensão do projeto. Após uma primeira conversa, podemos apresentar uma proposta adequada à sua realidade.</div><div class="b">Depende dos serviços e da dimensão do projeto. Nas campanhas, o investimento em anúncios é pago separadamente dos honorários <mark class="tbc">[a confirmar]</mark>. Depois da primeira conversa, apresentamos uma proposta com valores.</div></div>
+  <div class="r same h"><div class="k">9 · P</div><div class="a">O que acontece depois de pedir a Análise Estratégica?</div><div class="b">O que acontece depois de pedir a Análise Estratégica?</div></div>
+  <div class="r"><div class="k">9 · R</div><div class="a">A nossa equipa entra em contacto para conhecer o projeto, identificar as prioridades e perceber se existe enquadramento para uma colaboração. Este primeiro contacto não implica qualquer compromisso de contratação.</div><div class="b">A equipa PowerLogos contacta-o pelos dados que deixou <mark class="tbc">[prazo de resposta a confirmar; só publicar com compromisso da equipa]</mark>, para conhecer o projeto e perceber se faz sentido avançar. Esta conversa não implica qualquer compromisso de contratação.</div></div>
+  <p class="why"><b>Por que muda:</b> a objeção mais forte do briefing ("já fiz anúncios e não vi resultados") não tinha resposta na FAQ; agora tem, sem passar de 9 perguntas (as duas sobre contratação parcial juntam-se na 5). Respostas mais curtas e concretas.</p>
+</section>
+
+<!-- 11 -->
+<section class="sec">
+  <h2><span>11</span>Conversão (formulário)</h2>
+  <div class="head"><div>Bloco</div><div class="ca">João</div><div class="cb">Alternativa</div></div>
+  <div class="r h"><div class="k">H2</div><div class="a">O próximo passo começa com uma conversa</div><div class="b">Fale-nos do seu projeto. Começamos por aí.</div></div>
+  <div class="r"><div class="k">Lead 1</div><div class="a">Se pretende atrair procura mais qualificada, fortalecer a sua marca médica ou criar novas oportunidades de reconhecimento profissional, teremos todo o gosto em conhecer o seu projeto.</div><div class="b">Na Análise Estratégica, ouvimos o que a clínica ou o médico quer alcançar, olhamos para o que já existe e apontamos as oportunidades que nos parecem mais relevantes.</div></div>
+  <div class="r"><div class="k">Lead 2</div><div class="a">Peça a sua Análise Estratégica e descubra onde a comunicação e o marketing podem fazer a diferença para a sua clínica ou atividade profissional.</div><div class="b">Se concluirmos que não é o momento ou o serviço certo, dizemos-lho com franqueza.</div></div>
+  <div class="r same"><div class="k">Reforço</div><div class="a">Uma primeira conversa personalizada, sem compromisso.</div><div class="b">Uma primeira conversa personalizada, sem compromisso.</div></div>
+  <div class="r same"><div class="k">Título do form</div><div class="a">Peça a sua Análise Estratégica</div><div class="b">Peça a sua Análise Estratégica</div></div>
+  <div class="r"><div class="k">Subtítulo do form</div><div class="a">Preencha os seus dados e a equipa PowerLogos entrará em contacto consigo para conhecer os seus objetivos.</div><div class="b">Quatro campos, sem perguntas sobre orçamento ou faturação. A equipa PowerLogos contacta-o depois para conhecer os seus objetivos.</div></div>
+  <div class="r same"><div class="k">Campos</div><div class="a">Nome · E-mail · Telefone · Nome da clínica ou empresa</div><div class="b">Nome · E-mail · Telefone · Nome da clínica ou empresa</div></div>
+  <div class="r same"><div class="k">Botão</div><div class="a">Pedir Análise Estratégica</div><div class="b">Pedir Análise Estratégica</div></div>
+  <div class="r same"><div class="k">Sob o botão</div><div class="a">Sem compromisso.</div><div class="b">Sem compromisso.</div></div>
+  <div class="r same"><div class="k">Privacidade</div><div class="a">Ao enviar o formulário, os seus dados serão utilizados para responder ao pedido de contacto, de acordo com a Política de Privacidade da PowerLogos.</div><div class="b">Ao enviar o formulário, os seus dados serão utilizados para responder ao pedido de contacto, de acordo com a Política de Privacidade da PowerLogos.</div></div>
+  <p class="why"><b>Por que muda:</b> a lead 1 diz o que acontece na Análise (dentro do que o briefing define, sem prometer relatório nem prazo). A lead 2 troca "descubra" por um compromisso de franqueza. O subtítulo tira o receio de perguntas sobre dinheiro.</p>
+</section>
+
+<!-- Complementares -->
+<section class="sec">
+  <h2><span>+</span>Obrigado e SEO</h2>
+  <div class="head"><div>Bloco</div><div class="ca">João</div><div class="cb">Alternativa</div></div>
+  <div class="r"><div class="k">Obrigado · título</div><div class="a">Pedido recebido. Obrigado pelo seu contacto!</div><div class="b">Pedido recebido. Obrigado pelo seu contacto.</div></div>
+  <div class="r"><div class="k">Obrigado · texto</div><div class="a">A equipa PowerLogos irá analisar o seu pedido e entrar em contacto através dos dados indicados. Entretanto, pode conhecer melhor o nosso trabalho no website da PowerLogos.</div><div class="b">A equipa PowerLogos vai ler o seu pedido e contactá-lo pelos dados que indicou. Entretanto, pode conhecer melhor o nosso trabalho em powerlogos.pt.</div></div>
+  <div class="r same"><div class="k">Title SEO</div><div class="a">Marketing Médico para Clínicas e Médicos | PowerLogos</div><div class="b">Marketing Médico para Clínicas e Médicos | PowerLogos</div></div>
+  <div class="r"><div class="k">Meta description</div><div class="a">Marketing para médicos e clínicas: Google Ads, marca pessoal médica e assessoria de imprensa. Peça a sua Análise Estratégica à PowerLogos.</div><div class="b">Marketing para médicos, dentistas e clínicas em Portugal: Google Ads, marca pessoal e assessoria de imprensa. Peça a sua Análise Estratégica à PowerLogos.</div></div>
+  <div class="r same"><div class="k">Slug</div><div class="a">/marketing-saude/</div><div class="b">/marketing-saude/</div></div>
+  <p class="why"><b>Por que muda:</b> sai o ponto de exclamação (tom sóbrio). A meta description inclui "dentistas" e "Portugal" (público prioritário do briefing) e fica com 154 caracteres.</p>
+</section>
+
+</main>
+
+<script>
+(function(){
+  var modeBtns=document.querySelectorAll('.bar button[data-mode]');
+  modeBtns.forEach(function(b){
+    b.addEventListener('click',function(){
+      document.body.classList.remove('only-a','only-b');
+      if(b.dataset.mode) document.body.classList.add(b.dataset.mode);
+      modeBtns.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});
+    });
+  });
+  var tg=document.getElementById('tg-changed');
+  tg.addEventListener('click',function(){
+    var on=document.body.classList.toggle('only-changed');
+    tg.setAttribute('aria-pressed',on?'true':'false');
+  });
+})();
+</script>
+</body>
+</html>
